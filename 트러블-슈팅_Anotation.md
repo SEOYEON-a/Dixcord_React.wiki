@@ -45,7 +45,6 @@ const [userList, setuserList] = useState([]);
 React에서도 잘 출력됐다.
 
 ![문제 발생](https://github.com/user-attachments/assets/87bc1460-9f25-4a6b-bb0c-3eb363a7ac65)
-
 <br>
 
 #### 2. 문제 해결
