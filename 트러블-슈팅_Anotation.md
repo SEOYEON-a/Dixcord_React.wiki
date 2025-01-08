@@ -14,7 +14,7 @@ INFO: 적어도 하나의 JAR가 TLD들을 찾기 위해 스캔되었으나 아�
 ```
 자꾸 에러가 발생했다.. 
 controller에서 
-``
+```
 @GetMapping(value="/api/sideBarUser", produces = MediaType.APPLICATION_JSON_UTF8_VALUE)
 	public List<UserVO> sideBarUsers() {
 		log.warn("유저목록");
